@@ -1,0 +1,15 @@
+C:\Projets\ErpSolution\src\Erp.Modules.Projets\bin\Debug\net9.0\Erp.Modules.Projets.deps.json
+C:\Projets\ErpSolution\src\Erp.Modules.Projets\bin\Debug\net9.0\Erp.Modules.Projets.dll
+C:\Projets\ErpSolution\src\Erp.Modules.Projets\bin\Debug\net9.0\Erp.Modules.Projets.pdb
+C:\Projets\ErpSolution\src\Erp.Modules.Projets\bin\Debug\net9.0\Erp.Shared.dll
+C:\Projets\ErpSolution\src\Erp.Modules.Projets\bin\Debug\net9.0\Erp.Shared.pdb
+C:\Projets\ErpSolution\src\Erp.Modules.Projets\obj\Debug\net9.0\Erp.Modules.Projets.csproj.AssemblyReference.cache
+C:\Projets\ErpSolution\src\Erp.Modules.Projets\obj\Debug\net9.0\Erp.Modules.Projets.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projets\ErpSolution\src\Erp.Modules.Projets\obj\Debug\net9.0\Erp.Modules.Projets.AssemblyInfoInputs.cache
+C:\Projets\ErpSolution\src\Erp.Modules.Projets\obj\Debug\net9.0\Erp.Modules.Projets.AssemblyInfo.cs
+C:\Projets\ErpSolution\src\Erp.Modules.Projets\obj\Debug\net9.0\Erp.Modules.Projets.csproj.CoreCompileInputs.cache
+C:\Projets\ErpSolution\src\Erp.Modules.Projets\obj\Debug\net9.0\Erp.Modu.F356E383.Up2Date
+C:\Projets\ErpSolution\src\Erp.Modules.Projets\obj\Debug\net9.0\Erp.Modules.Projets.dll
+C:\Projets\ErpSolution\src\Erp.Modules.Projets\obj\Debug\net9.0\refint\Erp.Modules.Projets.dll
+C:\Projets\ErpSolution\src\Erp.Modules.Projets\obj\Debug\net9.0\Erp.Modules.Projets.pdb
+C:\Projets\ErpSolution\src\Erp.Modules.Projets\obj\Debug\net9.0\ref\Erp.Modules.Projets.dll

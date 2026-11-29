@@ -1,0 +1,11 @@
+C:\Projets\ErpSolution\src\Erp.Modules.RH\obj\Debug\net9.0\Erp.Modules.RH.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projets\ErpSolution\src\Erp.Modules.RH\obj\Debug\net9.0\Erp.Modules.RH.AssemblyInfoInputs.cache
+C:\Projets\ErpSolution\src\Erp.Modules.RH\obj\Debug\net9.0\Erp.Modules.RH.AssemblyInfo.cs
+C:\Projets\ErpSolution\src\Erp.Modules.RH\obj\Debug\net9.0\Erp.Modules.RH.csproj.CoreCompileInputs.cache
+C:\Projets\ErpSolution\src\Erp.Modules.RH\bin\Debug\net9.0\Erp.Modules.RH.deps.json
+C:\Projets\ErpSolution\src\Erp.Modules.RH\bin\Debug\net9.0\Erp.Modules.RH.dll
+C:\Projets\ErpSolution\src\Erp.Modules.RH\bin\Debug\net9.0\Erp.Modules.RH.pdb
+C:\Projets\ErpSolution\src\Erp.Modules.RH\obj\Debug\net9.0\Erp.Modules.RH.dll
+C:\Projets\ErpSolution\src\Erp.Modules.RH\obj\Debug\net9.0\refint\Erp.Modules.RH.dll
+C:\Projets\ErpSolution\src\Erp.Modules.RH\obj\Debug\net9.0\Erp.Modules.RH.pdb
+C:\Projets\ErpSolution\src\Erp.Modules.RH\obj\Debug\net9.0\ref\Erp.Modules.RH.dll

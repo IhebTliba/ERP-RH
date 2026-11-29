@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="9.0.7" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="10.3.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Erp.Shared\Erp.Shared.csproj" />
+    <ProjectReference Include="..\Erp.Modules.RH\Erp.Modules.RH.csproj" />
+    <ProjectReference Include="..\Erp.Modules.Projets\Erp.Modules.Projets.csproj" />
+  </ItemGroup>
+
+</Project>

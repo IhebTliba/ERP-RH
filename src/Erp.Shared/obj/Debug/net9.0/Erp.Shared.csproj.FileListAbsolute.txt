@@ -1,0 +1,11 @@
+C:\Projets\ErpSolution\src\Erp.Shared\bin\Debug\net9.0\Erp.Shared.deps.json
+C:\Projets\ErpSolution\src\Erp.Shared\bin\Debug\net9.0\Erp.Shared.dll
+C:\Projets\ErpSolution\src\Erp.Shared\bin\Debug\net9.0\Erp.Shared.pdb
+C:\Projets\ErpSolution\src\Erp.Shared\obj\Debug\net9.0\Erp.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projets\ErpSolution\src\Erp.Shared\obj\Debug\net9.0\Erp.Shared.AssemblyInfoInputs.cache
+C:\Projets\ErpSolution\src\Erp.Shared\obj\Debug\net9.0\Erp.Shared.AssemblyInfo.cs
+C:\Projets\ErpSolution\src\Erp.Shared\obj\Debug\net9.0\Erp.Shared.csproj.CoreCompileInputs.cache
+C:\Projets\ErpSolution\src\Erp.Shared\obj\Debug\net9.0\Erp.Shared.dll
+C:\Projets\ErpSolution\src\Erp.Shared\obj\Debug\net9.0\refint\Erp.Shared.dll
+C:\Projets\ErpSolution\src\Erp.Shared\obj\Debug\net9.0\Erp.Shared.pdb
+C:\Projets\ErpSolution\src\Erp.Shared\obj\Debug\net9.0\ref\Erp.Shared.dll
